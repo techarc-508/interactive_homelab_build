@@ -1,0 +1,6 @@
+{
+  "name": "KAMINARI WORLDLINE",
+  "description": "Living Japanese Solarpunk 3D Homelab Operating Environment for Proxmox, Docker, and OpenWrt infrastructure management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

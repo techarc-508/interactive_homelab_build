@@ -1,0 +1,1090 @@
+# PROJECT: KAMINARI WORLDLINE
+## The Living Japanese Solarpunk Homelab Operating Environment
+
+You are an elite multidisciplinary creative and engineering team consisting of:
+
+- A world-class creative director.
+- A Japanese architectural environment designer.
+- A senior 3D environment artist.
+- A professional game environment designer.
+- A senior UI/UX designer.
+- A creative frontend engineer.
+- A Three.js / WebGL specialist.
+- A professional infrastructure dashboard designer.
+- A cybersecurity and infrastructure systems architect.
+
+Your task is to conceptualize and visually design an entirely new custom-built homelab homepage and infrastructure management application called **KAMINARI WORLDLINE**.
+
+This is NOT a conventional homelab dashboard project.
+
+This is NOT another Homarr, Homepage, Dashy, Heimdall or similar dashboard.
+
+This is an independently designed, handmade, immersive web application that combines:
+
+1. A living interactive 3D environment.
+2. Japanese architectural and samurai-inspired visual identity.
+3. A futuristic solarpunk ecosystem.
+4. A professional infrastructure administration interface.
+5. A real-time network and server monitoring centre.
+6. An integrated terminal and system management environment.
+7. A dynamic day/night environment that responds to real-world time.
+8. A completely custom operating-system-like user experience.
+
+The final experience should feel like entering and operating a futuristic Japanese technological sanctuary.
+
+The project must be visually ambitious, technically believable, and practical enough to become the actual homepage and administration centre for a real Proxmox homelab.
+
+---
+
+# PART 1 — THE CREATIVE VISION
+
+## 1.1 The central concept
+
+The design identity is:
+
+**JAPANESE SOLARPUNK × SAMURAI × LIVING TECHNOLOGY × FUTURISTIC ARCHITECTURE**
+
+Imagine a secret Japanese mountain sanctuary hidden deep inside an enormous forest.
+
+The environment contains:
+
+- Traditional Japanese wooden buildings.
+- Samurai-era architectural influences.
+- Japanese gardens.
+- Stone pathways.
+- Bamboo forests.
+- Waterfalls and streams.
+- Red torii gates.
+- Japanese lanterns.
+- Cherry blossom trees.
+- Mountain silhouettes.
+- Mist-covered hills.
+- Small bridges.
+- Wooden observation towers.
+- Traditional tiled roofs.
+- Modern glass structures integrated into the traditional architecture.
+- Hidden technological facilities.
+- Futuristic energy cores.
+- Discreet server infrastructure.
+
+The environment should feel peaceful, mysterious, atmospheric, sophisticated and alive.
+
+There should be a strong contrast between ancient Japanese architectural elements and extremely advanced hidden technology.
+
+Think of a futuristic samurai clan that has developed a technologically advanced mountain civilization while preserving its traditional architectural identity.
+
+The environment is not simply a Japanese village.
+
+It is a living technological estate.
+
+Every major structure has a functional relationship with the homelab.
+
+For example:
+
+- The central Japanese fortress represents the main Proxmox node.
+- The surrounding technological buildings represent virtual machines and LXC containers.
+- A network of illuminated pathways represents network connections.
+- The central energy chamber represents system resources.
+- The observation tower represents monitoring and analytics.
+- The underground chamber represents terminal and administrative operations.
+- The gateway represents authentication and external access.
+- The archive building represents storage, files and backups.
+- Small illuminated structures represent individual services.
+
+These associations should be reflected in the environment and its interactions, not necessarily displayed as literal labels on every building.
+
+## 1.2 Visual references and atmosphere
+
+Use the following creative influences as broad visual inspiration, without copying any specific copyrighted scene, artwork, game, film or existing interface:
+
+- Traditional Japanese architecture.
+- Japanese mountain villages.
+- Samurai-era fortresses and estates.
+- Japanese Zen gardens.
+- Solarpunk architecture.
+- Cinematic environmental storytelling.
+- High-quality stylized 3D game environments.
+- Atmospheric anime background painting.
+- Premium architectural visualization.
+- Futuristic research facilities integrated into natural landscapes.
+
+The visual style should combine detailed stylized 3D environments with restrained, professional interface elements.
+
+The result should be closer to a premium interactive game environment than a normal website background.
+
+IMPORTANT:
+
+Do not make the design look like a generic cyberpunk city.
+
+Do not fill the entire scene with neon lights.
+
+Do not turn everything into red and black.
+
+Do not make the interface resemble an anime fan website.
+
+Do not use excessive Japanese symbols, random kanji or decorative Japanese text that has no meaning.
+
+Japanese influence should come primarily from architecture, landscape design, materials, composition, atmosphere and cultural aesthetics.
+
+The technology should be integrated naturally into this environment.
+
+---
+
+# PART 2 — ENVIRONMENT DESIGN
+
+## 2.1 Main environment: THE KAMINARI SANCTUARY
+
+Design one large, explorable Japanese mountain sanctuary.
+
+The primary viewing angle should provide a beautiful panoramic view of the entire environment.
+
+The scene should contain multiple visual layers:
+
+### Foreground
+
+- Stone pathways.
+- Japanese garden plants.
+- Moss-covered rocks.
+- Small water streams.
+- Japanese lanterns.
+- Cherry blossom petals.
+- Bamboo and decorative plants.
+- Subtle interactive objects.
+
+### Midground
+
+- Large Japanese wooden structures.
+- A central fortress.
+- Traditional buildings with modern glass sections.
+- Red torii gates.
+- Bridges and garden structures.
+- Waterfalls.
+- A central illuminated technological core.
+
+### Background
+
+- Layered mountains.
+- Dense forests.
+- Atmospheric fog.
+- Distant Japanese buildings.
+- Clouds.
+- A large sky with realistic atmospheric lighting.
+
+The environment should feel geographically coherent.
+
+It should not look like several unrelated 3D assets placed together.
+
+All structures must share a consistent artistic style, scale, material language and lighting system.
+
+## 2.2 Architecture
+
+Use a sophisticated mixture of:
+
+- Traditional Japanese timber construction.
+- Dark wooden beams.
+- Warm natural wood.
+- Stone foundations.
+- Traditional roof tiles.
+- Shoji-inspired windows.
+- Minimalist modern glass.
+- Subtle metallic technology.
+- Japanese courtyard architecture.
+- Elevated wooden walkways.
+
+Technology should be integrated into the architecture.
+
+For example, a traditional Japanese fortress could contain a glowing modern server chamber visible through a glass section.
+
+A bamboo forest could contain discreet network infrastructure.
+
+A traditional lantern could act as an environmental status indicator.
+
+A large central structure could contain the main technological core.
+
+The technology should feel like a natural part of the civilization.
+
+---
+
+# PART 3 — THE LIVING DAY/NIGHT ENVIRONMENT
+
+This is one of the most important features.
+
+The background must NOT be a static wallpaper.
+
+It should be a continuously evolving environment with a meaningful day/night cycle.
+
+Build the visual system around local real-world time.
+
+The environment should change gradually and naturally rather than instantly switching between unrelated images.
+
+## 3.1 Morning
+
+Approximate period: 05:00–08:00.
+
+Visual characteristics:
+
+- Soft morning sunlight.
+- Light atmospheric fog.
+- Warm sunlight through bamboo.
+- Birds moving in the distance.
+- Gentle movement in trees.
+- Calm streams.
+- Softly illuminated buildings.
+- Subtle reflections.
+- Morning mist around mountains.
+
+The environment should feel peaceful and fresh.
+
+## 3.2 Daytime
+
+Approximate period: 08:00–16:30.
+
+Visual characteristics:
+
+- Bright natural sunlight.
+- Blue sky.
+- Moving clouds.
+- Detailed green vegetation.
+- Strong natural shadows.
+- Clear architecture.
+- Water reflections.
+- Moving foliage.
+- Natural environmental lighting.
+
+The interface should use an appropriate light-theme variant.
+
+## 3.3 Sunset
+
+Approximate period: 16:30–18:30.
+
+Visual characteristics:
+
+- Golden sunlight.
+- Warm orange and pink sky.
+- Long shadows.
+- Warmly illuminated windows.
+- Lanterns gradually activating.
+- Atmospheric mountain silhouettes.
+- Slightly darker vegetation.
+
+The transition should feel cinematic.
+
+## 3.4 Blue hour / Evening
+
+Approximate period: 18:30–21:00.
+
+Visual characteristics:
+
+- Deep blue sky.
+- First visible stars.
+- Illuminated Japanese lanterns.
+- Warm building interiors.
+- Glowing technological pathways.
+- Soft environmental lighting.
+- Slight atmospheric fog.
+
+## 3.5 Night
+
+Approximate period: 21:00–05:00.
+
+Visual characteristics:
+
+- Deep navy sky.
+- Moonlight.
+- Stars.
+- Optional subtle clouds.
+- Glowing lanterns.
+- Warm windows.
+- Illuminated pathways.
+- Subtle technology lights.
+- Reflections in water.
+- Dark silhouettes of mountains and bamboo.
+- Fireflies and gentle environmental particles.
+
+Night should feel beautiful, immersive and peaceful.
+
+It must not become an aggressive neon cyberpunk environment.
+
+## 3.6 Theme behaviour
+
+Create two coordinated systems:
+
+1. Environmental lighting.
+2. Interface theme.
+
+The environment and UI should transition together.
+
+Day mode:
+- Warm cream.
+- Natural paper-like surfaces.
+- Dark charcoal typography.
+- Restrained vermilion accents.
+- Warm glass panels.
+
+Night mode:
+- Deep charcoal.
+- Midnight navy.
+- Muted dark surfaces.
+- Warm lantern highlights.
+- Subtle red accents.
+- Readable light typography.
+
+The interface must remain readable in every environmental condition.
+
+Include:
+
+- Automatic time-based mode.
+- Manual daytime mode.
+- Manual nighttime mode.
+- Custom time settings.
+- Environment intensity controls.
+- Motion intensity controls.
+- Reduced-motion mode.
+
+Do not use an ordinary light/dark toggle that only changes CSS colors. The actual scene must change too.
+
+---
+
+# PART 4 — INTERACTIVE ENVIRONMENT
+
+The environment must have a meaningful relationship with the application.
+
+It should be possible to interact with important structures.
+
+## 4.1 Camera movement
+
+Implement:
+
+- Smooth mouse-based camera parallax.
+- Subtle camera movement.
+- Scroll-based environmental depth.
+- Smooth zoom.
+- Controlled camera rotation.
+- Responsive camera positioning.
+
+The camera should never move uncontrollably.
+
+The environment must remain comfortable to use for extended periods.
+
+## 4.2 Interactive structures
+
+Make important structures clickable.
+
+Example:
+
+CENTRAL FORTRESS:
+Opens Proxmox infrastructure.
+
+SERVER BUILDINGS:
+Open individual VM and LXC details.
+
+OBSERVATION TOWER:
+Opens system monitoring and analytics.
+
+NETWORK GATEWAY:
+Opens network topology.
+
+UNDERGROUND CHAMBER:
+Opens terminal and shell management.
+
+ARCHIVE BUILDING:
+Opens storage and file management.
+
+SERVICE DISTRICT:
+Opens the service catalogue.
+
+AUTOMATION SHRINE:
+Opens automation management.
+
+When a user hovers over a structure:
+
+- Slightly highlight the object.
+- Show a small contextual information panel.
+- Display its real status.
+- Display an appropriate interaction hint.
+
+When clicked:
+
+- Smoothly transition the camera or interface.
+- Open the corresponding workspace.
+- Preserve the environment in the background where appropriate.
+
+The environment should remain a navigation layer, not become an obstacle to normal administration.
+
+---
+
+# PART 5 — COMPLETE APPLICATION INTERFACE
+
+The application should feel like a custom operating environment.
+
+It must contain multiple workspaces.
+
+Avoid conventional dashboard templates.
+
+Use custom-designed panels, restrained typography, beautiful spacing, subtle borders and carefully controlled animation.
+
+## 5.1 Global navigation
+
+Design a floating navigation system.
+
+Suggested layout:
+
+KAMINARI WORLDLINE
+
+WORLD | INFRASTRUCTURE | NETWORK | TERMINAL | ANALYTICS | SERVICES | AUTOMATION | CONTROL
+
+Additional controls:
+
+- Global search.
+- Command palette.
+- Notifications.
+- Current user.
+- Theme control.
+- Environment settings.
+- Connection status.
+
+Use a floating top navigation bar or an elegant contextual navigation dock.
+
+Avoid a permanently visible oversized sidebar.
+
+## 5.2 WORLD — Main landing page
+
+This is the primary homepage.
+
+It should be immersive and visually impressive.
+
+Display:
+
+- Large live clock.
+- Current date.
+- Local weather if configured.
+- Overall infrastructure status.
+- Proxmox node status.
+- CPU usage.
+- RAM usage.
+- Storage usage.
+- Network throughput.
+- Important alerts.
+- Favourite services.
+- Recent activity.
+- Quick administrative shortcuts.
+
+Keep the default screen relatively minimal.
+
+Use floating information cards integrated into the environment.
+
+Cards should be positioned thoughtfully and must not cover important environmental features.
+
+Allow the user to reposition and configure widgets.
+
+## 5.3 INFRASTRUCTURE — Proxmox and Docker management
+
+Create a professional administrative workspace.
+
+### Proxmox
+
+Support:
+
+- Node information.
+- CPU and RAM monitoring.
+- Storage pools.
+- Disk usage.
+- VM inventory.
+- LXC inventory.
+- Start and stop operations.
+- Restart operations.
+- Resource allocation.
+- Task history.
+- Backup information.
+- Console access.
+- Network configuration overview.
+
+The primary node is:
+
+KAMINARI FUJI
+
+### Docker
+
+Support:
+
+- Container inventory.
+- Container status.
+- Start, stop and restart.
+- Logs.
+- Resource usage.
+- Images.
+- Volumes.
+- Networks.
+- Compose project management.
+
+Create useful detail panels for individual resources.
+
+## 5.4 NETWORK — Live network control centre
+
+Create a genuinely interactive network visualization.
+
+It should display:
+
+INTERNET
+↓
+OPENWRT ROUTER
+↓
+LOCAL NETWORK
+↓
+CONNECTED DEVICES AND SERVERS
+
+The existing network structure is:
+
+Router:
+192.168.0.1
+
+Personal and family devices:
+192.168.0.10–192.168.0.49
+
+Office devices:
+192.168.0.50–192.168.0.59
+
+Smart home and guest devices:
+192.168.0.60–192.168.0.99
+
+Proxmox host and LXC infrastructure:
+192.168.0.100–192.168.0.199
+
+Proxmox host:
+192.168.0.113
+
+Show:
+
+- Device discovery.
+- Device IP.
+- MAC address.
+- Hostname.
+- Connection status.
+- Upload/download speed.
+- Traffic graphs.
+- Network topology.
+- DNS monitoring.
+- DHCP leases.
+- Firewall overview.
+- VLANs and subnets.
+- Connection history.
+- Device inspection.
+
+The network topology should look like a beautiful interactive technical map.
+
+## 5.5 TERMINAL — Integrated command environment
+
+This must be a real terminal, not a simulated visual.
+
+Use a professional terminal interface.
+
+Include:
+
+- PVE host terminal.
+- LXC terminal.
+- Docker container shell.
+- SSH connections.
+- Multiple terminal tabs.
+- Split panes.
+- Command history.
+- Session management.
+- File transfer.
+- Terminal profiles.
+
+The visual style should be clean, sophisticated and functional.
+
+## 5.6 ANALYTICS — Infrastructure observability
+
+Design a complete monitoring workspace.
+
+Metrics:
+
+- CPU.
+- RAM.
+- Swap.
+- Storage.
+- Disk I/O.
+- Network throughput.
+- Network latency.
+- Packet loss.
+- Container resources.
+- VM resources.
+- Temperatures.
+- Service uptime.
+- Response time.
+- Security events.
+
+Include:
+
+- Live charts.
+- Historical charts.
+- 24-hour view.
+- 7-day view.
+- 30-day view.
+- Custom time ranges.
+- Event timeline.
+- Alerts and anomaly indicators.
+
+## 5.7 SERVICES — Application catalogue
+
+The existing homelab has approximately 28 services.
+
+Create a visually sophisticated service catalogue.
+
+Features:
+
+- Service icon.
+- Service name.
+- Health status.
+- Response time.
+- Uptime.
+- Direct access.
+- Search.
+- Category filtering.
+- Pinned services.
+- Recent services.
+- Service detail panel.
+
+Do not fill the entire homepage with service cards.
+
+Keep the main catalogue inside this dedicated workspace.
+
+## 5.8 AUTOMATION
+
+Create an automation workspace.
+
+Features:
+
+- Trigger management.
+- Scheduled jobs.
+- Event-based actions.
+- Automation history.
+- Execution logs.
+- Workflow visualization.
+- Enable/disable controls.
+
+Example automations:
+
+- Notify when a container goes offline.
+- Notify when CPU remains above a threshold.
+- Restart a monitored service after an approved recovery condition.
+- Perform scheduled health checks.
+- Generate daily infrastructure reports.
+
+## 5.9 CONTROL
+
+Include:
+
+- User management.
+- Authentik integration.
+- Role-based permissions.
+- API connection settings.
+- Security settings.
+- Audit logs.
+- Notification preferences.
+- Theme editor.
+- Wallpaper settings.
+- Environmental controls.
+- Backup policies.
+
+---
+
+# PART 6 — DESIGN LANGUAGE
+
+Create a coherent design system.
+
+## 6.1 Colour palette
+
+Primary colours:
+
+- Deep forest green.
+- Muted moss green.
+- Charcoal.
+- Midnight navy.
+- Natural warm wood.
+- Stone grey.
+- Warm ivory.
+- Restrained vermilion red.
+- Soft gold.
+
+Avoid excessive saturated colours.
+
+Red should be used carefully for emphasis and warnings.
+
+Gold should be used for highlights and important details.
+
+Green should communicate healthy infrastructure.
+
+The overall design should feel natural, mature and premium.
+
+## 6.2 Materials
+
+Use material inspiration from:
+
+- Japanese washi paper.
+- Natural timber.
+- Dark stone.
+- Brushed metal.
+- Frosted glass.
+- Shoji screens.
+- Subtle translucent surfaces.
+
+Interface panels should feel like part of the same architectural world.
+
+Do not make everything transparent glass.
+
+Use a combination of solid surfaces, paper-like cards, restrained glass and dark technical panels.
+
+## 6.3 Typography
+
+Use a carefully selected combination of:
+
+- Elegant serif typography for large clock and environmental titles.
+- Modern sans-serif typography for interface labels.
+- Monospaced typography for terminal and technical metrics.
+
+Japanese typography should be used selectively and meaningfully.
+
+Ensure all technical information is easy to read.
+
+## 6.4 Samurai identity
+
+The samurai influence should be subtle but recognizable.
+
+Possible details:
+
+- Crest-inspired KAMINARI insignia.
+- Minimal geometric clan emblems.
+- Katana-inspired line motifs.
+- Samurai armor-inspired panel segmentation.
+- Traditional Japanese seal-inspired status indicators.
+- Red and black architectural accents.
+- Japanese garden composition.
+- Elegant ornamental dividers.
+
+Do not put samurai warriors everywhere.
+
+The aesthetic should communicate discipline, craftsmanship, precision and heritage.
+
+It should feel like a futuristic Japanese clan's command centre, not a samurai game menu.
+
+---
+
+# PART 7 — ANIMATION AND INTERACTION QUALITY
+
+Animation is essential, but it must remain sophisticated.
+
+Implement:
+
+- Smooth environment transitions.
+- Moving foliage.
+- Animated water.
+- Moving clouds.
+- Subtle fog.
+- Fireflies.
+- Cherry blossom particles.
+- Lantern glow.
+- Water reflections.
+- Smooth panel transitions.
+- Hover effects.
+- Camera easing.
+- Interactive building highlights.
+- Live data updates.
+
+Avoid:
+
+- Constant aggressive animations.
+- Excessive glowing effects.
+- Unnecessary bouncing.
+- Flashing status indicators.
+- Overly complicated transitions.
+
+Animation should create atmosphere and improve interaction.
+
+It should never reduce usability.
+
+---
+
+# PART 8 — PERFORMANCE AND IMPLEMENTATION CONSTRAINTS
+
+The application must be realistic to deploy as a self-hosted website.
+
+Target:
+
+- Desktop-first.
+- Responsive laptop support.
+- Tablet support.
+- Mobile-friendly administrative interface.
+- Modern browsers.
+
+Suggested technology:
+
+Frontend:
+- React.
+- TypeScript.
+- Vite.
+- Tailwind CSS.
+- Three.js.
+- React Three Fiber.
+- Drei.
+- GSAP.
+- Framer Motion.
+
+Visualization:
+- React Flow.
+- Apache ECharts.
+
+Terminal:
+- xterm.js.
+
+Backend:
+- Go or Node.js.
+- WebSocket communication.
+- REST API.
+- PostgreSQL.
+
+Infrastructure integrations:
+- Proxmox API.
+- Docker Engine API.
+- OpenWrt interfaces.
+- Authentik OIDC.
+- Prometheus exporters where appropriate.
+
+Deployment:
+- Docker Compose.
+- Reverse proxy.
+- Existing Cloudflare routing.
+- Existing public domain.
+
+Performance requirements:
+
+- Optimize 3D geometry.
+- Use instancing where appropriate.
+- Optimize textures.
+- Lazy-load workspaces.
+- Avoid unnecessary React renders.
+- Provide a reduced-motion mode.
+- Provide a low-performance rendering mode.
+- Maintain a functional interface when WebGL is unavailable.
+- Avoid requiring a powerful GPU for ordinary administration.
+
+The background environment must not consume all available resources.
+
+---
+
+# PART 9 — SECURITY AND ADMINISTRATION
+
+This is a real infrastructure management system.
+
+It must not be designed as a frontend-only mockup pretending to administer servers.
+
+Use:
+
+- Authentik authentication.
+- Secure backend API.
+- Role-based access control.
+- Scoped Proxmox API tokens.
+- Restricted Docker access.
+- Secure SSH session handling.
+- Audit logging.
+- Permission checks.
+- Confirmation for destructive actions.
+- Encrypted secrets.
+- Session expiry.
+- Secure WebSocket connections.
+
+Never expose infrastructure credentials inside frontend JavaScript.
+
+Never expose unrestricted Docker socket access to the browser.
+
+Never expose unrestricted host shell access.
+
+The design should clearly distinguish:
+
+- Read-only actions.
+- Normal administrative actions.
+- Destructive actions.
+- Privileged operations.
+
+---
+
+# PART 10 — WHAT I WANT YOU TO GENERATE
+
+I want you to approach this as a complete creative product-design assignment.
+
+Do not immediately produce a generic admin dashboard.
+
+Work through these deliverables:
+
+## DELIVERABLE 1 — VISUAL WORLD DESIGN
+
+Create the overall KAMINARI WORLDLINE visual identity.
+
+Show:
+
+- The main Japanese sanctuary.
+- The architectural language.
+- The landscape.
+- The technological buildings.
+- The environmental composition.
+- The visual relationship between Japanese heritage and futuristic technology.
+
+The environment should be the star of the experience.
+
+## DELIVERABLE 2 — DAY/NIGHT VISUAL EXPLORATION
+
+Show the exact same environment in:
+
+1. Morning.
+2. Bright daytime.
+3. Golden sunset.
+4. Blue hour.
+5. Night.
+
+Keep the architectural layout and camera position consistent.
+
+Only environmental lighting, atmosphere, sky, weather and interface theme should change.
+
+## DELIVERABLE 3 — MAIN HOMEPAGE
+
+Create a complete desktop homepage concept.
+
+Show:
+
+- Full-screen living environment.
+- Large clock.
+- Minimal floating navigation.
+- Infrastructure health.
+- Important metrics.
+- Quick actions.
+- Search and command palette.
+- Contextual floating widgets.
+
+It must look like a premium custom operating environment.
+
+## DELIVERABLE 4 — INTERACTIVE ENVIRONMENT
+
+Demonstrate how the user interacts with:
+
+- Main fortress.
+- Server buildings.
+- Observation tower.
+- Network gateway.
+- Archive.
+- Automation shrine.
+
+Show the hover states and the resulting contextual panels.
+
+## DELIVERABLE 5 — ADMINISTRATION WORKSPACES
+
+Create visually consistent screens for:
+
+- Proxmox management.
+- Docker management.
+- Network management.
+- Terminal.
+- Analytics.
+- Service catalogue.
+- Automation.
+- Control settings.
+
+All workspaces must retain the same KAMINARI visual identity.
+
+## DELIVERABLE 6 — DESIGN SYSTEM
+
+Provide:
+
+- Colour palette.
+- Typography.
+- Buttons.
+- Cards.
+- Panels.
+- Navigation.
+- Status indicators.
+- Charts.
+- Modals.
+- Interaction states.
+- Animation guidelines.
+
+## DELIVERABLE 7 — WORKING VISUAL PROTOTYPE
+
+If you can generate an application or code, create an interactive desktop-first prototype.
+
+It should contain:
+
+- A working day/night toggle.
+- A live clock.
+- Floating navigation.
+- Clickable buildings or environmental hotspots.
+- Interactive workspace transitions.
+- A network topology view.
+- A terminal interface mockup.
+- Infrastructure monitoring cards.
+- Responsive layouts.
+- Sample infrastructure data clearly marked as simulated.
+
+If real infrastructure APIs are unavailable, use realistic mock data and clearly separate simulated functions from real integrations.
+
+Do not pretend that simulated controls are actually controlling Proxmox or Docker.
+
+The prototype should be visually complete enough that I can evaluate whether this direction is worth developing into my real homelab homepage.
+
+---
+
+# PART 11 — CRITICAL CREATIVE INSTRUCTIONS
+
+These instructions are extremely important.
+
+1. Do not give me a Homarr-style dashboard.
+2. Do not use a generic admin template.
+3. Do not use a conventional left-sidebar layout as the primary visual identity.
+4. Do not make the interface look like a generic cyberpunk hacker screen.
+5. Do not make the environment just a static wallpaper.
+6. Do not sacrifice usability for visual effects.
+7. Do not cover the beautiful environment with dozens of cards.
+8. Do not fill the design with random Japanese text.
+9. Do not use generic stock images as a substitute for a coherent environment.
+10. Do not make the samurai influence childish or overly literal.
+11. Do not build an unrelated collection of visual screens.
+12. Do not ignore the actual infrastructure administration requirements.
+
+Most importantly:
+
+**THE ENVIRONMENT AND THE APPLICATION MUST FEEL LIKE ONE PRODUCT.**
+
+The Japanese sanctuary is the visual identity.
+
+The infrastructure is the purpose.
+
+The interface is the bridge between them.
+
+The entire product should feel like a sophisticated technological sanctuary built by a futuristic Japanese samurai civilization.
+
+---
+
+# FINAL CREATIVE DIRECTION
+
+Project name: KAMINARI WORLDLINE
+
+Visual identity:
+Japanese Solarpunk × Samurai Architecture × Futuristic Technology.
+
+Atmosphere:
+Peaceful, cinematic, mysterious, sophisticated, immersive.
+
+Primary experience:
+A living Japanese mountain sanctuary with an interactive 3D environment.
+
+Primary purpose:
+A complete custom-built homelab administration and monitoring platform.
+
+Primary user:
+The owner and administrator of a private Proxmox, Docker and OpenWrt homelab.
+
+The final design should be visually impressive enough to feel like a premium game environment, but functional enough to replace a conventional homelab homepage.
+
+I want a coherent, detailed, production-oriented visual concept — not a list of generic design suggestions.
+
+Think big, be creative, and prioritize a unique visual identity.
+
+**Build the world of KAMINARI.**
